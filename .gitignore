@@ -1,5 +1,6 @@
 __pycache__/
 simple-adblock/
+instagram-media-downloader/
 *.py[cod]
 *.egg-info/
 .venv/

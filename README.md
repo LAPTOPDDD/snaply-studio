@@ -110,15 +110,6 @@ snaply-studio/
 - [ ] Выбор монитора при захвате всего экрана
 - [ ] Задержка захвата (таймер 3/5/10 секунд)
 
-## Разработчик
-
-<div align="center">
-  <img src="docs/developer-portrait.jpg" alt="Портрет разработчика Snaply Studio" width="280" />
-</div>
-
-**Samssus (LAPTOPDDD)** — автор и разработчик Snaply Studio.  
-Профиль: [github.com/LAPTOPDDD](https://github.com/LAPTOPDDD)
-
 ## Лицензия
 
 MIT — делайте что хотите, но с указанием авторства. См. [LICENSE](LICENSE).
